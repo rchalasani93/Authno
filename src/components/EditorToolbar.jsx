@@ -126,11 +126,11 @@ export default function EditorToolbar({ execCommand }) {
         onChange={handleFontChange}
         className="bg-transparent border border-white/40 text-white text-sm px-2 py-1 rounded-md focus:outline-none hover:border-white/60 transition"
       >
-        <option value="Arial">Arial</option>
-        <option value="Georgia">Georgia</option>
-        <option value="Courier New">Courier New</option>
-        <option value="Times New Roman">Times New Roman</option>
-        <option value="Verdana">Verdana</option>
+        <option className="text-black" value="Arial">Arial</option>
+        <option className="text-black" value="Georgia">Georgia</option>
+        <option className="text-black" value="Courier New">Courier New</option>
+        <option className="text-black" value="Times New Roman">Times New Roman</option>
+        <option className="text-black" value="Verdana">Verdana</option>
       </select>
 
       {/* === Size === */}
@@ -140,7 +140,7 @@ export default function EditorToolbar({ execCommand }) {
         className="bg-transparent border border-white/40 text-white text-sm px-2 py-1 rounded-md focus:outline-none hover:border-white/60 transition"
       >
         {[1, 2, 3, 4, 5, 6, 7].map((s) => (
-          <option key={s} value={s}>
+          <option className="text-black" key={s} value={s}>
             {s}
           </option>
         ))}
